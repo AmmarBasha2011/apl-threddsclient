@@ -1,0 +1,20 @@
+{
+  "name": "threddsclient",
+  "package": "threddsclient",
+  "version": "1.0.0",
+  "title": "مكتبة threddsclient — مكتبة threddsclient للغة APL للغة APL",
+  "description": "مكتبة threddsclient للغة APL. كلمات عربية للغة APL تلف حزمة threddsclient.",
+  "entry": "threddsclient_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "threddsclient"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "threddsclient"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-threddsclient"
+}
