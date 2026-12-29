@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة threddsclient للغة APL
 
 مكتبة threddsclient للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `threddsclient`.
